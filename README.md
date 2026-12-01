@@ -69,8 +69,7 @@ docker compose up -d --build
 - **Приложение**: http://localhost:8080
 - **Swagger**: http://localhost:8080/swagger-ui.html
 - **Kafka UI**: http://localhost:8081
-- **Prometheus**: http://localhost:9090
-- **Grafana**: http://localhost:3000 (admin/admin)
+
 
 ### 2. Локально
 
@@ -102,14 +101,6 @@ tunesphere/
 └── prometheus/
 ```
 
-## 🎯 Планы развития
-
-- [ ] Полноценный React/Vite фронтенд
-- [ ] Загрузка файлов через MinIO / S3
-- [ ] Реальное время (WebSocket + комментарии)
-- [ ] Продвинутые рекомендации
-- [ ] API Gateway + микросервисы
-- [ ] CI/CD (GitHub Actions)
 
 ---
 
